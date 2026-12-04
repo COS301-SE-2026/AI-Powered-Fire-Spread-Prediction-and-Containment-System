@@ -197,7 +197,7 @@ jobs:
           fetch-depth: 0
 
       - name: Run React Doctor
-        uses: millionco/react-doctor@736abc183ac491b4e954fc6bedec3a9a1b73d38b
+        uses: millionco/react-doctor@04648c5fbb38e45c3b8f252374ecaae65c241dac
         with:
           directory: app/frontend
           blocking: error
