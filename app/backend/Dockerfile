@@ -1,7 +1,7 @@
 # <----------------------------------------------------------------------------------------->
 #  Stage 1: Base Runtime & Shared Dependencies
 # <----------------------------------------------------------------------------------------->
-FROM python:3.12-slim@sha256:dd29372629eeba2dd003fd9e9d35a5b8236c44727875a0364254b5127af88e65 AS base
+FROM python:3.13-slim@sha256:168d3a5d10f2152f8e8d77b6843ac82c22a846cfefeef7afdf9aa630404e82a7 AS base
 
 # Install UV from official standalone binary
 COPY --from=ghcr.io/astral-sh/uv:0.5.11 /uv /bin/uv
